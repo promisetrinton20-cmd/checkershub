@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://promisetrinton20-cmd.github.io/checkershub/sitemap.xml
